@@ -47,6 +47,7 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 * [Carta](https://carta.com) - Equity management, 409A valuations, and fund administration.
 * [Pulley](https://pulley.com) - Cap table management designed for high-growth startups.
 * [Aumni](https://www.aumni.fund) - Investment analytics platform for private capital data.
+* [SAFE Calculator](https://www.angelbacked.co/tools/safe-calculator?ref=awesome-vc-tech-stack) - Free model of how SAFEs and convertible notes convert into the cap table at a priced round.
 
 ## CRM & Relationship Management
 * [Affinity](https://affinity.co) - Relationship intelligence CRM used heavily by VCs to manage deal flow.
