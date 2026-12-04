@@ -9,6 +9,7 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 - [Deal Sourcing Engines](#deal-sourcing-engines)
 - [Fundraising & LP Relations](#fundraising--lp-relations)
 - [Co-Investment & Syndicates](#co-investment--syndicates)
+- [LP Research & Public Data](#lp-research--public-data)
 - [Fund Administration & Cap Tables](#fund-administration--cap-tables)
 - [CRM & Relationship Management](#crm--relationship-management)
 - [Contributing](#contributing)
@@ -27,7 +28,7 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 ## Fundraising & LP Relations
 *Tools for GPs to raise capital and manage Limited Partner relationships.*
 
-* **[LPBacked.com](https://lpbacked.com)** - Intelligence for identifying and connecting with active Limited Partners (LPs) and Family Offices.
+* **[LPBacked.com](https://lpbacked.com)** - Database of 19,000+ limited partners in 133 countries with AUM and verified contacts. Browse the free [LP list](https://lpbacked.com/lp-list) by type and country, or the [family office database](https://lpbacked.com/family-office-database) of 8,000+ single and multi-family offices.
 * [PropertyLPs](https://propertylps.com) - Real estate LP database: search 5,500+ family offices, real estate firms, wealth managers and pensions by property type, strategy, market and deal format, with contacts.
 * **[FindLPs.com](https://www.findlps.com)** - Searchable database of 25,850+ limited partners and family offices across 139 countries, with verified direct contacts for fund managers raising capital.
 * [DocSend](https://www.docsend.com) - Secure document sharing for pitch decks and LP updates.
@@ -42,6 +43,19 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 * [Sydecar](https://www.sydecar.io) - Frictionless deal execution platform for syndicates and SPVs.
 * [Vauban](https://www.vauban.io) - Platform to launch and manage SPVs and Venture Funds online.
 * [AngelList Stack](https://www.angellist.com/stack) - Suite of tools for managing investments and roll-up vehicles.
+
+## LP Research & Public Data
+*Free and paid sources for building an LP target list before a fundraise.*
+
+* [Limited Partners Directory](https://lpbacked.com/limited-partners) - Free browsable directory of LPs by country, type and sector (family offices, pensions, endowments, foundations, fund of funds).
+* [College Endowment Rankings](https://lpbacked.com/endowments) - 2,430 US college endowments ranked by size, from federal IPEDS data.
+* [Form 5500 Pension Plan Search](https://lpbacked.com/filings/form-5500) - Search DOL Form 5500 filings for US pension plans with $50M+ in assets.
+* [SEC EDGAR Full-Text Search](https://www.sec.gov/edgar/search/) - Free search across Form D, Form ADV and 13F filings for fund and LP research.
+* [Preqin](https://www.preqin.com) - Institutional alternatives data with LP allocation and commitment history (enterprise pricing).
+* [PitchBook](https://pitchbook.com) - Private market data covering funds, LPs and deals (enterprise pricing).
+* [FINTRX](https://www.fintrx.com) - Family office and RIA intelligence with contact data.
+* [Dakota Marketplace](https://www.dakota.com) - Institutional and RIA investor database aimed at fundraising teams.
+* [PitchBook & Preqin Alternatives](https://lpbacked.com/alternatives) - Side-by-side pricing and feature comparison of LP data providers.
 
 ## Fund Administration & Cap Tables
 * [Carta](https://carta.com) - Equity management, 409A valuations, and fund administration.
