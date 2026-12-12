@@ -23,8 +23,8 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 * [SourceScrub](https://www.sourcescrub.com) - Deal origination platform for private equity and M&A.
 * [Harmonic](https://harmonic.ai) - Database of startups and tech talent for investors.
 * [Specter](https://specter.io) - AI-driven talent and company identification for early-stage investors.
-* [StartupSeeker](https://startup-seeker.com/database) - Free database for finding startups by sector, geography, funding stage, and existing investors.
 * [StackWho](https://stackwho.com) - Tech-stack lookup across 689,000+ companies — useful for technographic sourcing and technical due diligence.
+* [StartupSeeker](https://startup-seeker.com/database) - Free database for finding startups by sector, geography, funding stage, and existing investors.
 
 ## Fundraising & LP Relations
 *Tools for GPs to raise capital and manage Limited Partner relationships.*
