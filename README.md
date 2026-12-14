@@ -39,6 +39,7 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 *Resources for finding co-investors, angels, and syndicate partners.*
 
 * **[AngelBacked.co](https://angelbacked.co)** - Track angel activity to find co-investment opportunities and emerging scout networks.
+* [Creditable First Check Atlas](https://creditable.vc/first-check/lead-investors) - Compare co-investors across cited pre-seed and seed rounds, check lead roles and download the shared rounds as CSV.
 * [VCSift](https://vcsift.com) - Searchable database of 200,000+ angels, VCs, and family offices, every one with a verified email — useful for mapping the co-investor landscape around a round, stage, or sector.
 * [Sydecar](https://www.sydecar.io) - Frictionless deal execution platform for syndicates and SPVs.
 * [Vauban](https://www.vauban.io) - Platform to launch and manage SPVs and Venture Funds online.
