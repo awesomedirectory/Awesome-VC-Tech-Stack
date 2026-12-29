@@ -53,6 +53,7 @@ This list is designed to help General Partners (GPs) build a modern efficient st
 * [SEC EDGAR Full-Text Search](https://www.sec.gov/edgar/search/) - Free search across Form D, Form ADV and 13F filings for fund and LP research.
 * [Preqin](https://www.preqin.com) - Institutional alternatives data with LP allocation and commitment history (enterprise pricing).
 * [PitchBook](https://pitchbook.com) - Private market data covering funds, LPs and deals (enterprise pricing).
+* [Final Close LP Lists](https://www.finalclose.io/lp-lists) - Free lists of limited partners by type and country, including family offices, funds of funds and sovereign wealth funds.
 * [FINTRX](https://www.fintrx.com) - Family office and RIA intelligence with contact data.
 * [Dakota Marketplace](https://www.dakota.com) - Institutional and RIA investor database aimed at fundraising teams.
 * [PitchBook & Preqin Alternatives](https://lpbacked.com/alternatives) - Side-by-side pricing and feature comparison of LP data providers.
